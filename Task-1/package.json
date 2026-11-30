@@ -13,5 +13,13 @@
   "dependencies": {
     "ejs": "^7.0.2",
     "express": "^5.3.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Laxmanpund/Cognifyz.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Laxmanpund/Cognifyz/issues"
+  },
+  "homepage": "https://github.com/Laxmanpund/Cognifyz#readme"
 }

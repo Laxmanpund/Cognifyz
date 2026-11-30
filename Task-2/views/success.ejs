@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Successful</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0fdf4;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: green;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Registration Successful!</h1>
+
+    <h3>Welcome, <%= student.name %>!</h3>
+
+    <p>Email: <%= student.email %></p>
+    <p>Mobile: <%= student.mobile %></p>
+    <p>Age: <%= student.age %></p>
+    <p>Gender: <%= student.gender %></p>
+    <p>Course: <%= student.course %></p>
+
+    <a href="/">Back to Registration</a>
+</div>
+
+</body>
+</html>
