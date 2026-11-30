@@ -22,3 +22,4 @@ app.post("/submit", (req, res) => {
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 });
+// Cognifyz Internship - Task 1 completed
