@@ -1,0 +1,254 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(15, 23, 42, 0.95);
+    padding: 18px 0;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 700;
+    color: #38bdf8 !important;
+}
+
+.nav-link {
+    color: #f8fafc !important;
+    margin-left: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #164e63);
+    padding: 120px 20px 60px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: 800;
+    animation: slideDown 1s ease;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cbd5e1;
+    margin: 20px 0 30px;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero .btn {
+    padding: 12px 28px;
+    border-radius: 30px;
+    background: #38bdf8;
+    border: none;
+    color: #0f172a;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.hero .btn:hover {
+    background: #f8fafc;
+    transform: translateY(-5px);
+}
+
+/* Common Sections */
+.section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.section p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* Skills */
+.skill-card {
+    background: #1e293b;
+    padding: 30px 15px;
+    border-radius: 15px;
+    font-weight: 600;
+    border: 1px solid #334155;
+    transition: 0.4s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    background: #0e7490;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+}
+
+/* Projects */
+.project-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: #1e293b;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    transition: 0.4s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #020617;
+    padding: 25px 15px;
+    color: #94a3b8;
+}
+
+/* Animations */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .nav-link {
+        margin: 5px 0;
+    }
+
+    .hero {
+        min-height: 85vh;
+        padding-top: 110px;
+    }
+
+    .section {
+        padding: 65px 15px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .skill-card {
+        padding: 20px;
+    }
+
+    .project-card {
+        padding: 22px;
+    }
+}
+
+
+
+/* Contact Section */
+.contact-section {
+    background: #111c32;
+}
+
+.contact-intro {
+    margin-bottom: 35px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact-card {
+    background: #1e293b;
+    padding: 28px 15px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    transition: all 0.4s ease;
+    overflow-wrap: anywhere;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.15);
+}
+
+.contact-card h3 {
+    color: #38bdf8;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.contact-card p,
+.contact-card a {
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    color: #38bdf8;
+}
