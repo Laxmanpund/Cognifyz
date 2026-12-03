@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Cognifyz</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="dashboard-header">
+    <a href="/dashboard" class="brand">COGNIFYZ</a>
+
+    <form action="/logout" method="POST">
+      <button type="submit" class="logout-btn">Logout</button>
+    </form>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="welcome-card">
+      <p class="eyebrow">YOUR PERSONAL SPACE</p>
+      <h1>Welcome, <%= user.name %>!</h1>
+      <p>You have successfully logged in.</p>
+    </section>
+
+    <section class="profile-card">
+      <h2>Account Information</h2>
+
+      <div class="profile-item">
+        <span>Full Name</span>
+        <strong><%= user.name %></strong>
+      </div>
+
+      <div class="profile-item">
+        <span>Email Address</span>
+        <strong><%= user.email %></strong>
+      </div>
+
+      <div class="profile-item">
+        <span>Account Created</span>
+        <strong><%= new Date(user.createdAt).toLocaleDateString() %></strong>
+      </div>
+    </section>
+
+    <section class="api-card">
+      <h2>Protected API</h2>
+      <p>Your profile is available through an authenticated API endpoint.</p>
+      <code>GET /dashboard/api/profile</code>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Cognifyz Technologies | Task 6</p>
+  </footer>
+
+</body>
+</html>
