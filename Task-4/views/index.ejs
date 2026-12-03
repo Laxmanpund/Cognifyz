@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Registration | Cognifyz Task 4</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Student Registration Portal</h1>
+        <p>Complex Form Validation & Dynamic DOM Manipulation</p>
+    </header>
+
+    <nav class="navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#register" class="nav-link">Registration</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- Home Page -->
+        <section id="home" class="page">
+
+            <h2>Welcome to Student Portal</h2>
+
+            <p>
+                Welcome to our Advanced Student Registration Portal.
+                Register yourself and explore our courses.
+            </p>
+
+            <div class="home-content">
+                <h3>What We Offer</h3>
+
+                <ul>
+                    <li>Advanced Form Validation</li>
+                    <li>Password Strength Checker</li>
+                    <li>Dynamic Skills Management</li>
+                    <li>Real-Time User Interaction</li>
+                    <li>Client-Side Navigation</li>
+                </ul>
+
+                <a href="#register" class="start-btn">
+                    Get Started
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- About Page -->
+        <section id="about" class="page" hidden>
+
+            <h2>About This Project</h2>
+
+            <p>
+                This project is developed as part of the
+                Cognifyz Technologies Full Stack Development Internship.
+            </p>
+
+            <div class="about-content">
+
+                <h3>Project Features</h3>
+
+                <ul>
+                    <li>Complex Form Validation using JavaScript.</li>
+                    <li>Password strength checking.</li>
+                    <li>Email and mobile number validation.</li>
+                    <li>Confirm password matching.</li>
+                    <li>Dynamic Add and Remove Skills.</li>
+                    <li>Client-Side Routing without page reload.</li>
+                </ul>
+
+                <h3>Technologies Used</h3>
+
+                <p>
+                    HTML5, CSS3, JavaScript, Node.js, Express.js and EJS.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Registration Page -->
+        <section id="register" class="page" hidden>
+
+            <h2>Student Registration Form</h2>
+
+            <p class="form-description">
+                Fill in your details to complete registration.
+            </p>
+
+            <form id="registrationForm" novalidate>
+
+                <!-- Full Name -->
+                <div class="form-group">
+
+                    <label for="fullName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                    >
+
+                    <small class="error" id="nameError"></small>
+
+                </div>
+
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                    >
+
+                    <small class="error" id="emailError"></small>
+
+                </div>
+
+
+                <!-- Mobile -->
+                <div class="form-group">
+
+                    <label for="mobile">Mobile Number</label>
+
+                    <input
+                        type="tel"
+                        id="mobile"
+                        placeholder="Enter 10-digit mobile number"
+                        maxlength="10"
+                        autocomplete="tel"
+                    >
+
+                    <small class="error" id="mobileError"></small>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-group">
+
+                    <label for="password">Create Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a strong password"
+                        autocomplete="new-password"
+                    >
+
+                    <div class="password-strength">
+                        <div id="strengthBar"></div>
+                    </div>
+
+                    <small id="strengthText"></small>
+
+                    <small class="error" id="passwordError"></small>
+
+                </div>
+
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Re-enter your password"
+                        autocomplete="new-password"
+                    >
+
+                    <small class="error" id="confirmError"></small>
+
+                </div>
+
+
+                <!-- Course -->
+                <div class="form-group">
+
+                    <label for="course">Select Course</label>
+
+                    <select id="course">
+
+                        <option value="">Choose a course</option>
+
+                        <option value="Full Stack Development">
+                            Full Stack Development
+                        </option>
+
+                        <option value="Frontend Development">
+                            Frontend Development
+                        </option>
+
+                        <option value="Backend Development">
+                            Backend Development
+                        </option>
+
+                        <option value="JavaScript">
+                            JavaScript
+                        </option>
+
+                        <option value="React.js">
+                            React.js
+                        </option>
+
+                    </select>
+
+                    <small class="error" id="courseError"></small>
+
+                </div>
+
+
+                <!-- Dynamic Skills -->
+                <div class="form-group">
+
+                    <label>Technical Skills</label>
+
+                    <div id="skillsContainer">
+
+                        <input
+                            type="text"
+                            class="skill-input"
+                            placeholder="Enter a skill"
+                        >
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="addSkillBtn"
+                    >
+                        + Add Skill
+                    </button>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Register Now
+                </button>
+
+                <!-- Response Message -->
+                <div id="message" role="status" aria-live="polite"></div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Cognifyz Technologies Internship</p>
+        <p>Task 4 - Complex Form Validation and Dynamic DOM Manipulation</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+
+</body>
+
+</html>
